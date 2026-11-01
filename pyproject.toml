@@ -1,0 +1,14 @@
+[project]
+name = "mba"
+version = "0.1.0"
+description = "Exam questions from my Master of Business Administration at the University of Padova"
+requires-python = ">=3.11"
+dependencies = [
+    "mkdocs>=1.6.1",
+    "mkdocs-exclude-search>=0.6.7",
+    "mkdocs-ezlinks-plugin>=0.1.14",
+    "mkdocs-git-revision-date-localized-plugin>=1.6.2",
+    "mkdocs-material[imaging]>=9.8.0",
+    "mkdocs-minify-plugin>=0.8.0",
+    "pymdown-extensions>=12.3",
+]

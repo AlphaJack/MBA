@@ -2,22 +2,19 @@
 
 ## Installation
 
-Install [Python](https://www.python.org/downloads/) and [Git](https://git-scm.com/) on your device, then run
+Install [uv](https://docs.astral.sh/uv/) and [Git](https://git-scm.com/) on your device, then run
 
 ```bash
 git clone https://github.com/AlphaJack/MBA
 cd MBA
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
+uv sync
 ```
 
 ## Apply changes
 
 ```bash
 cd MBA
-source .venv/bin/activate
-python -m mkdocs serve
+uv run mkdocs serve
 ```
 
 The website should now be visible from <http://127.0.0.1:8000/MBA/>,
@@ -36,6 +33,5 @@ git push
 
 ```bash
 cd MBA
-source .venv/bin/activate
-python -m mkdocs gh-deploy
+uv run mkdocs gh-deploy
 ```
